@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+</head>
+<body>
+<h1>Simple Calculator</h1>
+<p>Perform all Operations using JavaScript</p>
+<p id="add"></p>
+<p id="sub"></p>
+<p id="mul"></p>
+<p id="div"></p>
+
+<script>
+    var num1 = 236;
+    var num2 = 12;
+
+    document.getElementById("add").innerHTML = "Addition: " + (num1 + num2);
+    document.getElementById("sub").innerHTML = "Subtraction: " + (num1 - num2);
+    document.getElementById("mul").innerHTML = "Multiplication: " + (num1 * num2);
+    document.getElementById("div").innerHTML = "Division: " + (num1 / num2);
+</script>
+</body>
+</html>
